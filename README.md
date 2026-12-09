@@ -1,33 +1,23 @@
-# Ex07 Smiley Drawing using HTML5 Canvas
-## Date:
-## AIM:
-To design a web application to draw a smiley face using HTML5 Canvas and JavaScript.
-## DESIGN STEPS:
-### Step 1:
-Create an HTML5 web page with a Canvas element for drawing the smiley face.
+# JSdrawing
+Ex.No:07 JAVASCRIPT-BASED DRAWING APPLICATION
+Date:
+AIM
+To develop a JavaScript-based drawing application using HTML5 Canvas to draw shapes such as Line, Rectangle, and Circle.
 
-### Step 2:
-Set the width and height of the Canvas and define its drawing area.
-
-### Step 3:
-Use JavaScript to obtain the Canvas context and draw the circular face using the arc() method.
-
-### Step 4:
-Use different colors and drawing methods to create the face, eyes, nose and smiling mouth.
-
-### Step 5:
-Use CSS to create an attractive webpage and properly align the Canvas.
-
-### Step 6:
-Validate the HTML and CSS code and execute the web application in Localhost.
-
-## PROGRAM
-
-
-
-## OUTPUT
-
-
-
-## RESULT
-Thus the program for creating Smiley using HTML5 Canvas graphics is successfully executed.
+ALGORITHM
+Create an HTML page.
+Add a <canvas> element to create the drawing area.
+Add a drop-down list to select the shape (Line, Rectangle, or Circle).
+Obtain the canvas context using getContext("2d").
+Capture the starting coordinates when the mouse button is pressed (mousedown).
+Capture the ending coordinates when the mouse button is released (mouseup).
+Determine the selected shape from the drop-down list.
+Draw the selected shape:
+Use moveTo() and lineTo() for a line.
+Use strokeRect() for a rectangle.
+Use arc() for a circle.
+Display the drawn shape on the canvas.
+PROGRAM
+OUTPUT
+RESULT
+A JavaScript-based drawing application was successfully developed using HTML5 Canvas. The application enables users to draw Lines, Rectangles, and Circles interactively using mouse events.
